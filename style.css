@@ -1,0 +1,140 @@
+/* Estilos Base de la Página */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 0;
+    background-color: #f8fafc;
+    color: #1e293b;
+}
+
+header {
+    background-color: #0f172a; /* Azul noche elegante */
+    color: white;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+header p {
+    color: #94a3b8;
+    font-size: 1.1rem;
+    margin-top: 0.5rem;
+}
+
+/* Animación del cursor parpadeante de la máquina de escribir */
+#typer-title::after {
+    content: '|';
+    animation: parpadeo 0.7s infinite;
+}
+
+@keyframes parpadeo {
+    50% { opacity: 0; }
+}
+
+.container {
+    max-width: 800px;
+    margin: -2rem auto 2rem auto; /* Eleva un poco las tarjetas sobre el header */
+    padding: 0 1rem;
+}
+
+.card {
+    background: white;
+    padding: 2rem;
+    margin-bottom: 1.5rem;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+h2 {
+    color: #1e3a8a; /* Azul corporativo */
+    border-bottom: 2px solid #e2e8f0;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+    font-size: 1.4rem;
+}
+
+/* Diseño estético para tus áreas de interés */
+.grid-intereses {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.interes-item {
+    background-color: #f1f5f9;
+    padding: 1rem;
+    border-radius: 6px;
+    text-align: center;
+    border-left: 4px solid #1e3a8a;
+}
+
+.interes-item h3 {
+    margin: 0;
+    font-size: 1.05rem;
+    color: #1e293b;
+}
+
+/* Elementos del Glosario JS */
+.instruccion {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 1rem;
+}
+
+.botones-container {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+    flex-wrap: wrap;
+}
+
+.btn-glosario {
+    background-color: #1e3a8a;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+    font-weight: bold;
+    transition: background-color 0.2s;
+}
+
+.btn-glosario:hover {
+    background-color: #2563eb;
+}
+
+/* Cuadro Informativo de JavaScript */
+#cuadro-definicion {
+    background-color: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 1rem;
+    border-radius: 6px;
+    margin-top: 1rem;
+}
+
+#texto-definicion {
+    margin: 0;
+    font-style: italic;
+    color: #1e3a8a;
+    font-weight: 500;
+}
+
+/* Clases de Control de Visibilidad */
+.hidden {
+    display: none;
+}
+
+.visible {
+    display: block;
+}
+
+footer {
+    text-align: center;
+    padding: 1.5rem;
+    background-color: #0f172a;
+    color: #94a3b8;
+    margin-top: 3rem;
+    font-size: 0.9rem;
+}
